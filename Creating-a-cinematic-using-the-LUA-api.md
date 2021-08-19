@@ -284,7 +284,7 @@ These scripts have access to the following variables: `self, timeline, stage, ne
 * `t`: Time.
 * `dt`: Deltatime.
 
-You can also use the previously set memory variables. Like units, effects, etc. You can get the by the name you indexed them by earlier. Like this `self.mem.{type}[{index}]`. Example: `self.mem.units["boat"]`. Or you can use the `custom` type to define custom variables for saving during the cinematic. If needed you can also get the dialog metadata from `self.dialog_meta_data`.
+You can also use the previously set memory variables. Like units, effects, etc. You can get them by the name you indexed them by earlier. Like this `self.mem.{type}[{index}]`. Example: `self.mem.units["boat"]`. Or you can use the `custom` type to define custom variables for saving during the cinematic. If needed you can also get the dialog metadata from `self.dialog_meta_data`.
 
 # Hologram (`cine_data.hologram`)
 Specifies the data for the hologram and text. For rotation use either `rot` or `align`, not both.
