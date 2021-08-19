@@ -267,9 +267,9 @@ A list of effect indexes for effects to be deleted.
 
 ### Timeline stage: Fading effects
 A stage can start a fade in/out or be a black screen. (All optional)
-`stage.blackscreen`: Boolean value if a blackscreen should be shown from now on.
-`stage.fade_in`: Time in seconds for fade in length.
-`stage.fade_out`: Time in seconds for fade out length.
+* `stage.blackscreen`: Boolean value if a blackscreen should be shown from now on.
+* `stage.fade_in`: Time in seconds for fade in length.
+* `stage.fade_out`: Time in seconds for fade out length.
 
 # Scripts
 Intro Cinematics have the ability to run custom scripts for additional effects. Like moving objects or dialogue specific lengths.
