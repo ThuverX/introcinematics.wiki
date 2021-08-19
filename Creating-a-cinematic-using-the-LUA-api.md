@@ -289,9 +289,9 @@ You can also use the previously set memory variables. Like units, effects, etc. 
 # Hologram (`cine_data.hologram`)
 Specifies the data for the hologram and text. For rotation use either `rot` or `align`, not both.
 * `hologram.size`: Size of the hologram. ⚠️Watch out, this has its limits and can cut of text for long map names.
-* `hologram.rot`: Rotation of the hologram as `Vector3`.
+* `hologram.rot`: Rotation of the hologram as `Rotation`.
 * `hologram.align`: Rotation of the hologram aligned to the camera. Allowed values: `billboard_x, billboard_y, billboard_both`
-* `hologram.pos`: Position of the hologram as `Rotation`.
+* `hologram.pos`: Position of the hologram as `Vector3`.
 * `hologram.start`: Percentage of total length for when the hologram should appear. Usually above 50. (60 of 15 length = 9 seconds)
 
 # Unit Caveats
