@@ -167,7 +167,7 @@ I know this is a lot, you won't need most of it.
 * `cine_data.__original`: **⚠️(DO NOT USE)⚠️** Reserved only for official animations created for the mod.
 * `cine_data.hideblackbars`: Hides black bars from the cinematic, showing the entire screen.
 * `cine_data.update`: See [Scripts](#scripts)
-* `cine_data.hologram`: See [Hologram](#hologram)
+* `cine_data.hologram`: See [Hologram](#hologram-cine_datahologram)
 
 # Timeline
 The timeline is your main way of having timed events and camera movements.
