@@ -175,8 +175,8 @@ It is a list of `timelinestages`. The stage's index is not in seconds, but rathe
 Note that note of the stage components are required. If you only want to update the camera and not use anything else. You can!
 ## Timeline Stage
 * `stage.path`: This is the location of the camera at this time. Being an list containing a `Vector3` and a `Rotation`.
-* `stage.easing`: See [XML `from` and `to`](https://github.com/ThuverX/introcinematics/wiki/Creating-a-cinematic-using-the-XML-format#from-and-to)
-* `stage.fov`: The field of view at this time.
+* `stage.easing`: (Optional) See [XML `from` and `to`](https://github.com/ThuverX/introcinematics/wiki/Creating-a-cinematic-using-the-XML-format#from-and-to)
+* `stage.fov`: (Optional) The field of view at this time.
 
 ### Timeline stage: Units (`stage.units`)
 #### There are huge caveats with this system, [read below](#unit-caveats).
