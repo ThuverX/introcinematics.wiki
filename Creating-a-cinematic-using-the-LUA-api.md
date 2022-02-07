@@ -172,7 +172,7 @@ I know this is a lot, you won't need most of it.
 # Timeline
 The timeline is your main way of having timed events and camera movements.
 It is a list of `timelinestages`. The stage's index is not in seconds, but rather a percentage of `cine_data.length`. (60 of 15 length = 9 seconds)
-Note that note of the stage components are required. If you only want to update the camera and not use anything else. You can!
+Note that not all of the stage components are required. If you only want to update the camera and not use anything else. You can!
 ## Timeline Stage
 * `stage.path`: This is the location of the camera at this time. Being an list containing a `Vector3` and a `Rotation`.
 * `stage.easing`: (Optional) See [XML `from` and `to`](https://github.com/ThuverX/introcinematics/wiki/Creating-a-cinematic-using-the-XML-format#from-and-to)
