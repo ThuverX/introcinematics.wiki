@@ -177,6 +177,7 @@ Note that not all of the stage components are required. If you only want to upda
 * `stage.path`: This is the location of the camera at this time. Being an list containing a `Vector3` and a `Rotation`.
 * `stage.easing`: (Optional) See [XML `from` and `to`](https://github.com/ThuverX/introcinematics/wiki/Creating-a-cinematic-using-the-XML-format#from-and-to)
 * `stage.fov`: (Optional) The field of view at this time.
+* `stage.smooth_fov`: (Optional) Turns on field of view interpolation for this stage.
 
 ### Timeline stage: Units (`stage.units`)
 #### There are huge caveats with this system, [read below](#unit-caveats).
